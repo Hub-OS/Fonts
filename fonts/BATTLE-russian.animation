@@ -1,0 +1,98 @@
+animation state="BATTLE_U+0410"
+frame x="1" y="1" w="8" h="16"
+
+animation state="BATTLE_U+0411"
+frame x="10" y="1" w="8" h="16"
+
+animation state="BATTLE_U+0412"
+frame x="19" y="1" w="8" h="16"
+
+animation state="BATTLE_U+0413"
+frame x="28" y="1" w="8" h="16"
+
+animation state="BATTLE_U+0414"
+frame x="37" y="1" w="8" h="16"
+
+animation state="BATTLE_U+0415"
+frame x="46" y="1" w="8" h="16"
+
+animation state="BATTLE_U+0401"
+frame x="55" y="1" w="8" h="16"
+
+animation state="BATTLE_U+0416"
+frame x="64" y="1" w="8" h="16"
+
+animation state="BATTLE_U+0417"
+frame x="73" y="1" w="8" h="16"
+
+animation state="BATTLE_U+0418"
+frame x="82" y="1" w="8" h="16"
+
+animation state="BATTLE_U+0419"
+frame x="91" y="1" w="8" h="16"
+
+animation state="BATTLE_U+041A"
+frame x="100" y="1" w="8" h="16"
+
+animation state="BATTLE_U+041B"
+frame x="109" y="1" w="8" h="16"
+
+animation state="BATTLE_U+041C"
+frame x="118" y="1" w="8" h="16"
+
+animation state="BATTLE_U+041D"
+frame x="127" y="1" w="8" h="16"
+
+animation state="BATTLE_U+041E"
+frame x="136" y="1" w="8" h="16"
+
+animation state="BATTLE_U+041F"
+frame x="145" y="1" w="8" h="16"
+
+animation state="BATTLE_U+0420"
+frame x="1" y="17" w="8" h="16"
+
+animation state="BATTLE_U+0421"
+frame x="10" y="17" w="8" h="16"
+
+animation state="BATTLE_U+0422"
+frame x="19" y="17" w="8" h="16"
+
+animation state="BATTLE_U+0423"
+frame x="28" y="17" w="8" h="16"
+
+animation state="BATTLE_U+0424"
+frame x="37" y="17" w="8" h="16"
+
+animation state="BATTLE_U+0425"
+frame x="46" y="17" w="8" h="16"
+
+animation state="BATTLE_U+0426"
+frame x="55" y="17" w="8" h="16"
+
+animation state="BATTLE_U+0427"
+frame x="64" y="17" w="8" h="16"
+
+animation state="BATTLE_U+0428"
+frame x="73" y="17" w="8" h="16"
+
+animation state="BATTLE_U+0429"
+frame x="82" y="17" w="8" h="16"
+
+animation state="BATTLE_U+042A"
+frame x="91" y="17" w="8" h="16"
+
+animation state="BATTLE_U+042B"
+frame x="100" y="17" w="8" h="16"
+
+animation state="BATTLE_U+042C"
+frame x="109" y="17" w="8" h="16"
+
+animation state="BATTLE_U+042D"
+frame x="118" y="17" w="8" h="16"
+
+animation state="BATTLE_U+042E"
+frame x="127" y="17" w="8" h="16"
+
+animation state="BATTLE_U+042F"
+frame x="136" y="17" w="8" h="16"
