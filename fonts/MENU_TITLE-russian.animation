@@ -1,98 +1,98 @@
 animation state="MENU_TITLE_U+0410"
-frame x="1" y="1" w="7" h="7"
+frame x="1" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+0411"
-frame x="9" y="1" w="7" h="7"
+frame x="9" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+0412"
-frame x="17" y="1" w="7" h="7"
+frame x="17" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+0413"
-frame x="25" y="1" w="7" h="7"
+frame x="25" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+0414"
-frame x="33" y="1" w="7" h="7"
+frame x="33" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+0415"
-frame x="41" y="1" w="7" h="7"
+frame x="41" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+0401"
-frame x="49" y="1" w="7" h="7"
+frame x="49" y="1" w="7" h="9" originy="2"
 
 animation state="MENU_TITLE_U+0416"
-frame x="57" y="1" w="7" h="7"
+frame x="57" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+0417"
-frame x="65" y="1" w="7" h="7"
+frame x="65" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+0418"
-frame x="73" y="1" w="7" h="7"
+frame x="73" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+0419"
-frame x="81" y="1" w="7" h="7"
+frame x="81" y="1" w="7" h="9" originy="2"
 
 animation state="MENU_TITLE_U+041A"
-frame x="89" y="1" w="7" h="7"
+frame x="89" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+041B"
-frame x="97" y="1" w="7" h="7"
+frame x="97" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+041C"
-frame x="105" y="1" w="7" h="7"
+frame x="105" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+041D"
-frame x="113" y="1" w="7" h="7"
+frame x="113" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+041E"
-frame x="121" y="1" w="7" h="7"
+frame x="121" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+041F"
-frame x="129" y="1" w="7" h="7"
+frame x="129" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+0420"
-frame x="137" y="1" w="7" h="7"
+frame x="137" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+0421"
-frame x="145" y="1" w="7" h="7"
+frame x="145" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+0422"
-frame x="153" y="1" w="7" h="7"
+frame x="153" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+0423"
-frame x="161" y="1" w="7" h="7"
+frame x="161" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+0424"
-frame x="169" y="1" w="7" h="7"
+frame x="169" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+0425"
-frame x="177" y="1" w="7" h="7"
+frame x="177" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+0426"
-frame x="185" y="1" w="7" h="7"
+frame x="185" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+0427"
-frame x="193" y="1" w="7" h="7"
+frame x="193" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+0428"
-frame x="201" y="1" w="7" h="7"
+frame x="201" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+0429"
-frame x="209" y="1" w="7" h="7"
+frame x="209" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+042A"
-frame x="217" y="1" w="7" h="7"
+frame x="217" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+042B"
-frame x="225" y="1" w="7" h="7"
+frame x="225" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+042C"
-frame x="233" y="1" w="7" h="7"
+frame x="233" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+042D"
-frame x="241" y="1" w="7" h="7"
+frame x="241" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+042E"
-frame x="249" y="1" w="7" h="7"
+frame x="249" y="3" w="7" h="7"
 
 animation state="MENU_TITLE_U+042F"
-frame x="257" y="1" w="7" h="7"
+frame x="257" y="3" w="7" h="7"
